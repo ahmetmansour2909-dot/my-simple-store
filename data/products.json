@@ -1,0 +1,79 @@
+{
+  "E-LAP14": {
+    "sku": "E-LAP14",
+    "name": "Laptop 14\"",
+    "category": "Electronics",
+    "price": 28000.0,
+    "stock": 4
+  },
+  "E-MOUWL": {
+    "sku": "E-MOUWL",
+    "name": "Mouse Wireless",
+    "category": "Electronics",
+    "price": 600.0,
+    "stock": 40
+  },
+  "G-APPLE": {
+    "sku": "G-APPLE",
+    "name": "Apple (1kg)",
+    "category": "Grocery",
+    "price": 45.0,
+    "stock": 120
+  },
+  "G-BANAN": {
+    "sku": "G-BANAN",
+    "name": "Banana (1kg)",
+    "category": "Grocery",
+    "price": 32.0,
+    "stock": 110
+  },
+  "B-WATER": {
+    "sku": "B-WATER",
+    "name": "Water 1.5L",
+    "category": "Beverage",
+    "price": 8.0,
+    "stock": 200
+  },
+  "H-LAMP1": {
+    "sku": "H-LAMP1",
+    "name": "LED Lamp",
+    "category": "Home",
+    "price": 150.0,
+    "stock": 50
+  },
+  "S-NOTEA": {
+    "sku": "S-NOTEA",
+    "name": "Notebook A5",
+    "category": "Stationery",
+    "price": 25.0,
+    "stock": 300
+  },
+  "S-PENGL": {
+    "sku": "S-PENGL",
+    "name": "Gel Pen",
+    "category": "Stationery",
+    "price": 10.0,
+    "stock": 500
+  },
+  "G-COFB1": {
+    "sku": "G-COFB1",
+    "name": "Coffee Beans 1kg",
+    "category": "Grocery",
+    "price": 320.0,
+    "stock": 30
+  },
+  "B-TEA20": {
+    "sku": "B-TEA20",
+    "name": "Green Tea 200g",
+    "category": "Beverage",
+    "price": 140.0,
+    "stock": 35
+  },
+  "11111": {
+    "sku": "11111",
+    "name": "iphone 16",
+    "category": "Electronics",
+    "price": 1000.0,
+    "stock": 10
+  }
+}
